@@ -1,0 +1,1106 @@
+[
+    {
+        "id": 1,
+        "title": "Obra Sin Título 01",
+        "type": "Oleo",
+        "img": "./images/01.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 2,
+        "title": "Obra Sin Título 02",
+        "type": "Oleo",
+        "img": "./images/02.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 3,
+        "title": "Obra Sin Título 03",
+        "type": "Oleo",
+        "img": "./images/03.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 4,
+        "title": "Obra Sin Título 04",
+        "type": "Oleo",
+        "img": "./images/04.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 5,
+        "title": "Obra Sin Título 05",
+        "type": "Oleo",
+        "img": "./images/05.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 6,
+        "title": "Obra Sin Título 06",
+        "type": "Oleo",
+        "img": "./images/06.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 7,
+        "title": "Obra Sin Título 07",
+        "type": "Oleo",
+        "img": "./images/07.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 8,
+        "title": "Obra Sin Título 08",
+        "type": "Oleo",
+        "img": "./images/08.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 9,
+        "title": "Obra Sin Título 09",
+        "type": "Sumi-e",
+        "img": "./images/09.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 10,
+        "title": "Obra Sin Título 10",
+        "type": "Sumi-e",
+        "img": "./images/10.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 11,
+        "title": "Obra Sin Título 11",
+        "type": "Sumi-e",
+        "img": "./images/11.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 12,
+        "title": "Obra Sin Título 12",
+        "type": "Sumi-e",
+        "img": "./images/12.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 13,
+        "title": "Obra Sin Título 13",
+        "type": "Sumi-e",
+        "img": "./images/13.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 14,
+        "title": "Obra Sin Título 14",
+        "type": "Sumi-e",
+        "img": "./images/14.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 15,
+        "title": "Obra Sin Título 15",
+        "type": "Sumi-e",
+        "img": "./images/15.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 16,
+        "title": "Obra Sin Título 16",
+        "type": "Sumi-e",
+        "img": "./images/16.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 17,
+        "title": "Obra Sin Título 17",
+        "type": "Sumi-e",
+        "img": "./images/17.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 18,
+        "title": "Obra Sin Título 18",
+        "type": "Sumi-e",
+        "img": "./images/18.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 19,
+        "title": "Obra Sin Título 19",
+        "type": "Sumi-e",
+        "img": "./images/19.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 20,
+        "title": "Obra Sin Título 20",
+        "type": "Sumi-e",
+        "img": "./images/20.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 21,
+        "title": "Obra Sin Título 21",
+        "type": "Sumi-e",
+        "img": "./images/21.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 22,
+        "title": "Obra Sin Título 22",
+        "type": "Sumi-e",
+        "img": "./images/22.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 23,
+        "title": "Obra Sin Título 23",
+        "type": "Sumi-e",
+        "img": "./images/23.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 24,
+        "title": "Obra Sin Título 24",
+        "type": "Sumi-e",
+        "img": "./images/24.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 25,
+        "title": "Obra Sin Título 25",
+        "type": "Sumi-e",
+        "img": "./images/25.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 26,
+        "title": "Obra Sin Título 26",
+        "type": "Oleo",
+        "img": "./images/26.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 27,
+        "title": "Obra Sin Título 27",
+        "type": "Oleo",
+        "img": "./images/27.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 28,
+        "title": "Obra Sin Título 28",
+        "type": "Sumi-e",
+        "img": "./images/28.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 29,
+        "title": "Obra Sin Título 29",
+        "type": "Oleo",
+        "img": "./images/29.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 30,
+        "title": "Obra Sin Título 30",
+        "type": "Oleo",
+        "img": "./images/30.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 31,
+        "title": "Obra Sin Título 31",
+        "type": "Oleo",
+        "img": "./images/31.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 32,
+        "title": "Obra Sin Título 32",
+        "type": "Oleo",
+        "img": "./images/32.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 33,
+        "title": "Obra Sin Título 33",
+        "type": "Oleo",
+        "img": "./images/33.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 34,
+        "title": "Obra Sin Título 34",
+        "type": "Oleo",
+        "img": "./images/34.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 35,
+        "title": "Obra Sin Título 35",
+        "type": "Oleo",
+        "img": "./images/35.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 36,
+        "title": "Obra Sin Título 36",
+        "type": "Oleo",
+        "img": "./images/36.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 37,
+        "title": "Obra Sin Título 37",
+        "type": "Oleo",
+        "img": "./images/37.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 38,
+        "title": "Obra Sin Título 38",
+        "type": "Oleo",
+        "img": "./images/38.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 39,
+        "title": "Obra Sin Título 39",
+        "type": "Oleo",
+        "img": "./images/39.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 40,
+        "title": "Obra Sin Título 40",
+        "type": "Oleo",
+        "img": "./images/40.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 41,
+        "title": "Obra Sin Título 41",
+        "type": "Oleo",
+        "img": "./images/41.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 42,
+        "title": "Obra Sin Título 42",
+        "type": "Oleo",
+        "img": "./images/42.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 43,
+        "title": "Obra Sin Título 43",
+        "type": "Oleo",
+        "img": "./images/43.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 44,
+        "title": "Obra Sin Título 44",
+        "type": "Oleo",
+        "img": "./images/44.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 45,
+        "title": "Obra Sin Título 45",
+        "type": "Oleo",
+        "img": "./images/45.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 46,
+        "title": "Obra Sin Título 46",
+        "type": "Oleo",
+        "img": "./images/46.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 47,
+        "title": "Obra Sin Título 47",
+        "type": "Oleo",
+        "img": "./images/47.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 48,
+        "title": "Obra Sin Título 48",
+        "type": "Sumi-e",
+        "img": "./images/48.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 49,
+        "title": "Obra Sin Título 49",
+        "type": "Oleo",
+        "img": "./images/49.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 50,
+        "title": "Obra Sin Título 50",
+        "type": "Sumi-e",
+        "img": "./images/50.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 51,
+        "title": "Obra Sin Título 51",
+        "type": "Oleo",
+        "img": "./images/51.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 52,
+        "title": "Obra Sin Título 52",
+        "type": "Oleo",
+        "img": "./images/52.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 53,
+        "title": "Obra Sin Título 53",
+        "type": "Oleo",
+        "img": "./images/53.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 54,
+        "title": "Obra Sin Título 54",
+        "type": "Oleo",
+        "img": "./images/54.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 55,
+        "title": "Obra Sin Título 55",
+        "type": "Oleo",
+        "img": "./images/55.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 56,
+        "title": "Obra Sin Título 56",
+        "type": "Oleo",
+        "img": "./images/56.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 57,
+        "title": "Obra Sin Título 57",
+        "type": "Oleo",
+        "img": "./images/57.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 58,
+        "title": "Obra Sin Título 58",
+        "type": "Oleo",
+        "img": "./images/58.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 59,
+        "title": "Obra Sin Título 59",
+        "type": "Oleo",
+        "img": "./images/59.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 60,
+        "title": "Obra Sin Título 60",
+        "type": "Oleo",
+        "img": "./images/60.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 61,
+        "title": "Obra Sin Título 61",
+        "type": "Oleo",
+        "img": "./images/61.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 62,
+        "title": "Obra Sin Título 62",
+        "type": "Oleo",
+        "img": "./images/62.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 63,
+        "title": "Obra Sin Título 63",
+        "type": "Oleo",
+        "img": "./images/63.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 64,
+        "title": "Obra Sin Título 64",
+        "type": "Oleo",
+        "img": "./images/64.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 65,
+        "title": "Obra Sin Título 65",
+        "type": "Oleo",
+        "img": "./images/65.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 66,
+        "title": "Obra Sin Título 66",
+        "type": "Lapiz",
+        "img": "./images/66.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 67,
+        "title": "Obra Sin Título 67",
+        "type": "Lapiz",
+        "img": "./images/67.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 68,
+        "title": "Obra Sin Título 68",
+        "type": "Lapiz",
+        "img": "./images/68.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 69,
+        "title": "Obra Sin Título 69",
+        "type": "Lapiz",
+        "img": "./images/69.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 70,
+        "title": "Obra Sin Título 70",
+        "type": "Oleo",
+        "img": "./images/70.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 71,
+        "title": "Obra Sin Título 71",
+        "type": "Oleo",
+        "img": "./images/71.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 72,
+        "title": "Obra Sin Título 72",
+        "type": "Oleo",
+        "img": "./images/72.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 73,
+        "title": "Obra Sin Título 73",
+        "type": "Oleo",
+        "img": "./images/73.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 74,
+        "title": "Obra Sin Título 74",
+        "type": "Oleo",
+        "img": "./images/74.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 75,
+        "title": "Obra Sin Título 75",
+        "type": "Oleo",
+        "img": "./images/75.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 76,
+        "title": "Obra Sin Título 76",
+        "type": "Oleo",
+        "img": "./images/76.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 77,
+        "title": "Obra Sin Título 77",
+        "type": "Oleo",
+        "img": "./images/77.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 78,
+        "title": "Obra Sin Título 78",
+        "type": "Oleo",
+        "img": "./images/78.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 79,
+        "title": "Obra Sin Título 79",
+        "type": "Oleo",
+        "img": "./images/79.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 80,
+        "title": "Obra Sin Título 80",
+        "type": "Oleo",
+        "img": "./images/80.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 81,
+        "title": "Obra Sin Título 81",
+        "type": "Oleo",
+        "img": "./images/81.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 82,
+        "title": "Obra Sin Título 82",
+        "type": "Oleo",
+        "img": "./images/82.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 83,
+        "title": "Obra Sin Título 83",
+        "type": "Oleo",
+        "img": "./images/83.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 84,
+        "title": "Obra Sin Título 84",
+        "type": "Oleo",
+        "img": "./images/84.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 85,
+        "title": "Obra Sin Título 85",
+        "type": "Oleo",
+        "img": "./images/85.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 86,
+        "title": "Obra Sin Título 86",
+        "type": "Sumi-e",
+        "img": "./images/86.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 87,
+        "title": "Obra Sin Título 87",
+        "type": "Sumi-e",
+        "img": "./images/87.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 88,
+        "title": "Obra Sin Título 88",
+        "type": "Sumi-e",
+        "img": "./images/88.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 89,
+        "title": "Obra Sin Título 89",
+        "type": "Sumi-e",
+        "img": "./images/89.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 90,
+        "title": "Obra Sin Título 90",
+        "type": "Sumi-e",
+        "img": "./images/90.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 91,
+        "title": "Obra Sin Título 91",
+        "type": "Sumi-e",
+        "img": "./images/91.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    },
+    {
+        "id": 92,
+        "title": "Obra Sin Título 92",
+        "type": "Sumi-e",
+        "img": "./images/92.webp",
+        "desc": "Descripción pendiente de edición. Esta obra forma parte de la colección actual.",
+        "meta": {
+            "res": "Alta Resolución",
+            "process": "Obra Original",
+            "print": "Lienzo"
+        }
+    }
+]
