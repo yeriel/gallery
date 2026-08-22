@@ -1,0 +1,11 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
